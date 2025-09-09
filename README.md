@@ -60,10 +60,7 @@ Analyze branch and ATM distribution.
 
 📥 Installation & Setup
 
-Clone the repository:
 
-git clone https://github.com/your-username/MyBankDB.git
-cd MyBankDB
 
 
 Import the CSV files into MySQL:
