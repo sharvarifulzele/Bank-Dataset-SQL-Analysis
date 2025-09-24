@@ -71,21 +71,4 @@ Load each CSV file as a table (CUSTOMERS, ACCOUNTS, etc.).
 
 Start running SQL queries to analyze and manage the data.
 
-📌 Future Enhancements
-
-Build a frontend dashboard to visualize banking data.
-
-Add Python/Flask/Django integration for API-based access.
-
-Extend data with fraud detection & credit score simulation.
-
-🤝 Contribution
-
-Contributions are welcome! If you’d like to improve or extend this project:
-
-Fork the repo
-
-Create a new branch
-
-Submit a pull request
 
